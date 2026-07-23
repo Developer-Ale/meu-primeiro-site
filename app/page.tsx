@@ -1,5 +1,9 @@
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import Services from "./components/Services";
+import HowItWorks from "./components/HowItWorks";
+import Testimonials from "./components/Testimonials";
+import CtaFinal from "./components/CtaFinal";
 
 export default function Home() {
   return (
@@ -18,7 +22,11 @@ export default function Home() {
           </button>
       </section>
       </section>
+      <Services />
+      <HowItWorks />
+      <Testimonials />
+      <CtaFinal />
       <Footer />
     </>
   );
-}
+} 
